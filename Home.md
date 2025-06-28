@@ -127,6 +127,6 @@ Add input validation (e.g., regex for email)
 ![image](https://github.com/user-attachments/assets/561faf82-abf4-411c-8c87-3c4a2e136ef5)
 
 👤 Author
-Sachin Kumar Ojha
+Sachin Kumar Ojha <br>
 Student | Developer | Explorer
 
