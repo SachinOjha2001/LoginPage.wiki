@@ -2,7 +2,7 @@ Welcome to the Login Page wiki!<br>
 🔐 Login Page – Project Wiki<br>
 Welcome to the Login Page Wiki! This page offers detailed technical documentation, design decisions, and usage instructions for the Login Page project.
 
-<br>[New Line]<br>
+<br>[<br>=New Line]<br>
 
 📋 Table of Contents
 [Overview]
@@ -52,11 +52,11 @@ Vanilla JavaScript – Form logic and validation
 🗂 File Structure
 
 <br>
-Login-Page-Project/
+Login-Page-Project/<br>
 │
 ├── index.html       # Main HTML file<br>
 ├── index.css        # Styling for the login page<br>
-└── (Optional) README.md<br>
+└── (Optional) README.md<br><br>
 🧩 Code Breakdown<br>
 📄 HTML<br>
 The page includes:<br>
