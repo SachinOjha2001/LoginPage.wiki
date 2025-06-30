@@ -51,14 +51,15 @@ Vanilla JavaScript – Form logic and validation
 python
 Copy
 Edit
-Login-Page-Project/
+<br>
+Login-Page-Project/<br>
 │
-├── index.html       # Main HTML file
-├── index.css        # Styling for the login page
-└── (Optional) README.md
-🧩 Code Breakdown
-📄 HTML
-The page includes:
+├── index.html       # Main HTML file<br>
+├── index.css        # Styling for the login page<br>
+└── (Optional) README.md<br>
+🧩 Code Breakdown<br>
+📄 HTML<br>
+The page includes:<br>
 
 A form inside a div.login-container
 
@@ -67,6 +68,7 @@ Inputs for username and password
 Buttons for Login and Reset
 
 A p tag for status messages
+<br><br>
 
 🎨 CSS
 Styling includes:
@@ -78,6 +80,7 @@ Rounded inputs and buttons
 Hover effects
 
 Responsive rules for small screens
+<br><br>
 
 ⚙ JavaScript
 Basic validation logic:
@@ -87,6 +90,7 @@ Checks if both fields are filled
 Displays success or error message dynamically
 
 resetForm() resets both fields and messages
+<br><br>
 
 🛡 Validation Logic
 
@@ -106,6 +110,7 @@ This logic ensures the form is not submitted unless both inputs are filled.
     }
 }
 The design adjusts to smaller screen widths, improving mobile usability.
+<br><br>
 
 🚀 Future Improvements
 Connect to backend authentication (e.g., Node.js, PHP)
@@ -117,6 +122,7 @@ Add "Remember me" functionality
 Store user input using localStorage/sessionStorage
 
 Add input validation (e.g., regex for email)
+<br><br>
 
 🖼 Screenshots
 
@@ -125,6 +131,7 @@ Add input validation (e.g., regex for email)
 ![image](https://github.com/user-attachments/assets/077837d9-7512-4309-b604-6e8d30191d71)
 
 ![image](https://github.com/user-attachments/assets/561faf82-abf4-411c-8c87-3c4a2e136ef5)
+<br><br>
 
 👤 Author
 Sachin Kumar Ojha <br>
