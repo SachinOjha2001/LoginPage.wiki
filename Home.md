@@ -1,6 +1,8 @@
-Welcome to the Login Page wiki!
-🔐 Login Page – Project Wiki
+Welcome to the Login Page wiki!<br>
+🔐 Login Page – Project Wiki<br>
 Welcome to the Login Page Wiki! This page offers detailed technical documentation, design decisions, and usage instructions for the Login Page project.
+
+<br>[New Line]<br>
 
 📋 Table of Contents
 [Overview]
@@ -48,11 +50,9 @@ CSS3 – Styling and layout
 Vanilla JavaScript – Form logic and validation
 
 🗂 File Structure
-python
-Copy
-Edit
+
 <br>
-Login-Page-Project/<br>
+Login-Page-Project/
 │
 ├── index.html       # Main HTML file<br>
 ├── index.css        # Styling for the login page<br>
@@ -94,22 +94,22 @@ resetForm() resets both fields and messages
 
 🛡 Validation Logic
 
-if (username === "" || password === "") {
-    message.style.color = "red";
-    message.innerText = "Please fill in all fields!";
-} else {
-    message.style.color = "green";
-    message.innerText = "Login successful!";
+if (username === "" || password === "") {<br>
+    message.style.color = "red";<br>
+    message.innerText = "Please fill in all fields!";<br>
+} else {<br>
+    message.style.color = "green";<br>
+    message.innerText = "Login successful!";<br>
 }
-This logic ensures the form is not submitted unless both inputs are filled.
+This logic ensures the form is not submitted unless both inputs are filled.<br>
 
-📱 Responsiveness
-@media (max-width: 400px) {
-    .login-container {
-        width: 90%;
+📱 Responsiveness<br>
+@media (max-width: 400px) {<br>
+    .login-container {<br>
+        width: 90%;<br>
     }
 }
-The design adjusts to smaller screen widths, improving mobile usability.
+The design adjusts to smaller screen widths, improving mobile usability.<br>
 <br><br>
 
 🚀 Future Improvements
